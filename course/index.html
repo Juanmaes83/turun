@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kelingking Course Resources</title>
+<meta name="description" content="The Kelingking Beach build from the course Build Interactive 3D Landing Pages with Claude Code and Codex: the live page, the full code, the 3D scene and its 34 versions, a vocabulary with a copy-paste prompt for every technique, and the starter prompts.">
+<link rel="stylesheet" href="sheet.css">
+<style>
+.jump { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 22px; }
+.jump a { font: 600 12px 'Jost', sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 10px 16px; background: var(--panel); }
+.jump a:hover { border-color: var(--accent); color: var(--accent-deep); }
+.more { list-style: none; margin: -40px 0 70px; padding: 18px 22px; display: grid; gap: 10px; }
+.more li { display: flex; gap: 14px; align-items: baseline; flex-wrap: wrap; }
+.more span { font: 500 11px 'Jost', sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-dim); }
+.idx { display: grid; gap: 18px; margin: 0 0 34px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.chips a { font: 15px 'Jost', sans-serif; color: var(--ink); text-decoration: none; border: 1px solid var(--line); border-radius: 8px; padding: 6px 11px; background: var(--panel); }
+.chips a b { font: italic 400 16px 'Instrument Serif', serif; color: var(--accent); margin-right: 8px; }
+.chips a:hover { border-color: var(--accent); }
+.part-title { margin: 10px 0 16px; }
+.part-title .label { font-size: 12px; color: var(--accent-deep); }
+.after { margin: 14px 0 0; }
+.after a { font: 600 12px 'Jost', sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--accent-deep); text-decoration: none; }
+section.block > .label, section.block h2, .term, .part-title { scroll-margin-top: 20px; }
+.term figure { overflow: hidden; }
+.term figure::before { content: ""; position: absolute; inset: -40px; background: var(--img) center / cover; filter: blur(24px) brightness(.55) saturate(.9); }
+.term figure img { position: relative; object-fit: contain; }
+</style>
+</head><body>
+<div class="wrap">
+<header class="top"><a class="wordmark" href="./">Turun<small>Kelingking Beach</small></a><nav class="sheets"><a href="./" aria-current="page">Course</a><a href="#vocabulary">Vocabulary</a><a href="#prompts">Prompts</a><a href="../index.html" data-online="../">Landing page</a><a href="https://github.com/Sam1983Aing/turun-source">Code</a></nav></header>
+<section class="intro"><span class="label">Course · Build Interactive 3D Landing Pages with Claude Code and Codex</span>
+<h1>Everything from the <em>Kelingking Beach</em> build.</h1>
+<p>The live landing page, the full code, the 3D scene and its 34 versions, the words for every technique with a prompt you can paste straight into your agent, and the prompts to start your own.</p>
+<p>Once you know what an effect is called, you can ask any agent for it.</p>
+<div class="jump"><a href="#open">The page and the code</a><a href="#vocabulary">Vocabulary</a><a href="#prompts">Starter prompts</a></div></section>
+<div id="open" class="home-grid"><a class="home-card panel" href="../index.html" data-online="../"><img src="shots/hero.jpg" alt="">
+<div class="body"><h2>The live landing page</h2><p>The final Turun page from the course: a postcard on the sand that opens into the 3D scene of Kelingking Beach, then the walk down the cliff to the water. Best on a laptop in Chrome or Safari, and it takes about ten seconds to load.</p><span class="go">Open the page →</span></div></a><a class="home-card panel" href="https://github.com/Sam1983Aing/turun-source"><img src="shots/code.jpg" alt="">
+<div class="body"><h2>The full code</h2><p>Every file on GitHub: the landing page, the 3D scene it grew out of, the tools that checked every version and the process log. Free to learn from and build on (MIT).</p><span class="go">Open the repo →</span></div></a><a class="home-card panel" href="https://sam1983aing.github.io/kelingking/"><img src="shots/scene.jpg" alt="">
+<div class="body"><h2>The 3D scene on its own</h2><p>The descent without the travel page around it, from high above the bay, down the path on the ridge, to the sand. The cliffs, the path, the plants and the waves are all built by code when it loads.</p><span class="go">Open the scene →</span></div></a><a class="home-card panel" href="https://github.com/Sam1983Aing/turun-source/tree/main/docs/versions"><img src="shots/versions.jpg" alt="">
+<div class="body"><h2>Every version</h2><p>34 versions over eight days, each a git tag you can check out and run, with a short brief per version and the same nine camera shots for every one, so any two can be compared.</p><span class="go">See the versions →</span></div></a></div>
+<ul class="more panel"><li><a href="https://github.com/Sam1983Aing/turun-source/archive/refs/heads/main.zip">Download everything as a ZIP</a><span>about 310 MB</span></li><li><a href="https://github.com/Sam1983Aing/turun-source/blob/main/kelingking.html">The whole page in one file</a><span>download it and double-click, no install</span></li><li><a href="https://github.com/Sam1983Aing/turun-source/tags">Every version as a git tag</a><span>v1 to v34, plus stage-1 to stage-3b for how v1 was built</span></li><li><a href="https://github.com/Sam1983Aing/turun-source/tree/main/docs/gallery">The gallery</a><span>the same nine shots for every version</span></li><li><a href="https://github.com/Sam1983Aing/turun-source/blob/main/PROCESS.md">The process log</a><span>what each version changed and how it was fixed</span></li><li><a href="https://github.com/Sam1983Aing/turun-source/tree/main/src">The page's source</a><span>plain JavaScript and three.js, no build step</span></li><li><a href="https://github.com/Sam1983Aing/kelingking">The scene's own repo</a><span>the descent alone, v1 to v34</span></li></ul>
+<section class="block" id="vocabulary"><span class="label">Vocabulary · 36 techniques</span><h2>The words for the scene and the page.</h2>
+<p>Every technique named in the three videos, in the order they come up, with what it does and a prompt you can paste into your coding agent. Paste one prompt at a time into your own project, change the words in [brackets], then adjust the numbers until it feels right.</p>
+<div class="idx"><div class="idx-group"><span class="label">Part 1 · The 3D scene</span><div class="chips"><a href="#grey-first"><b>01</b>Grey shape first</a><a href="#art-director"><b>02</b>Art director</a><a href="#reference-photos"><b>03</b>Reference photos and the photo check</a><a href="#osm-terrain"><b>04</b>Terrain from OpenStreetMap</a><a href="#scanned-textures"><b>05</b>Scanned PBR textures</a><a href="#one-job"><b>06</b>One job per version</a><a href="#sun-from-photo"><b>07</b>Sun from the photo's date and time</a><a href="#waves"><b>08</b>Waves of every size</a><a href="#swash"><b>09</b>Swash</a><a href="#plants"><b>10</b>Plants grown in code</a><a href="#scroll-descent"><b>11</b>Scroll-driven descent</a><a href="#polishing"><b>12</b>The polishing phase</a><a href="#process-in-project"><b>13</b>Process in the project</a><a href="#breaking-wave"><b>14</b>Breaking wave</a><a href="#one-clock"><b>15</b>One clock</a><a href="#self-verify"><b>16</b>Self-verify</a><a href="#time-of-day"><b>17</b>Time of day</a></div></div><div class="idx-group"><span class="label">Part 2 · The landing page</span><div class="chips"><a href="#three-directions"><b>18</b>Three directions</a><a href="#loader"><b>19</b>Loader on the hero</a><a href="#clip-path"><b>20</b>Clip path</a><a href="#css-animations"><b>21</b>CSS animations while loading</a><a href="#rehearsal"><b>22</b>Physics fall with a rehearsal</a><a href="#handwritten"><b>23</b>Handwritten headline</a><a href="#light-sweep"><b>24</b>Sea gradient and light sweep</a><a href="#generated-image"><b>25</b>Generated background image</a><a href="#layers"><b>26</b>Layers like a stage set</a><a href="#multiply"><b>27</b>Multiply blend</a><a href="#transparent-png"><b>28</b>Transparent PNG</a><a href="#sand-gust"><b>29</b>Sand gust</a><a href="#live-postcard"><b>30</b>Live 3D postcard</a><a href="#transform"><b>31</b>Transform</a><a href="#dive-reverse"><b>32</b>The dive in reverse</a><a href="#the-line"><b>33</b>The Line</a><a href="#card-flip"><b>34</b>Card flip</a><a href="#borrowed-water"><b>35</b>Borrowed water</a><a href="#score"><b>36</b>Score out of ten</a></div></div></div>
+<h3 class="part-title" id="scene"><span class="label">Part 1 · The 3D scene</span></h3><div class="terms"><article class="term panel" id="grey-first">
+<figure style="--img:url('shots/grey-first.jpg')"><img src="shots/grey-first.jpg" alt="Grey shape first in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">01</span>
+<h2>Grey shape first</h2>
+<span class="label">Also called <b>Greybox, blockout, working in stages</b></span>
+<p class="what">Don't build the whole island at once. Start with one view, and make it recognisable in plain grey. And don't expect AI to build everything in one go, because it works in stages. First the shape, just grey, then the water, then the first surfaces, the rock, the sand and the green.</p>
+<span class="label">In the course · Part 1, A question first</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Don't try to build the whole [island] at once. Pick one shot, [the famous view from the clifftop], and get it recognisable in plain grey first, with no materials. Then work in stages and stop after each one to show me: the shape in grey, then the water, then the first surfaces ([rock, sand and green]), then real scanned textures. Tag each stage in git (stage-1, stage-2, stage-3) and tag the end of it v1. Tune the shape until its outline matches the reference photo from that view before you add anything else.</pre></div>
+</div></article><article class="term panel" id="art-director">
+<figure style="--img:url('shots/art-director.jpg')"><img src="shots/art-director.jpg" alt="Art director in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">02</span>
+<h2>Art director</h2>
+<span class="label">Also called <b>Creative direction, human in the loop</b></span>
+<p class="what">From there, the agent works on its own. I look at every version, and I say what I like and what I don't. Think of me as the art director, and the AI as the whole studio doing the work.</p>
+<span class="label">In the course · Part 1, The art director</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>You're the studio and I'm the art director. Between versions, work on your own: plan, build, check your work against the reference photos and fix what you find. At the end of each version, stop and show me side by sides of the same fixed shots as last time, plus a short clip, then wait. I'll tell you in plain words what I like, what I don't and what I want changed. Finding the cause is your job, I don't need to know it.</pre></div>
+</div></article><article class="term panel" id="reference-photos">
+<figure style="--img:url('shots/reference-photos.jpg')"><img src="shots/reference-photos.jpg" alt="Reference photos and the photo check in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">03</span>
+<h2>Reference photos and the photo check</h2>
+<span class="label">Also called <b>Reference board, outline check, photo matching</b></span>
+<p class="what">It starts with research, photos of the place from every angle, from drones, the clifftop, the path and the beach. Then the agent keeps checking what it builds against those photos until it matches. And after that, it checks again after every change.</p>
+<span class="label">In the course · Part 1, The research and the shape</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Before building anything, find 20 to 30 reference photos of [PLACE], sorted by the stops of the scroll: [from the air, the viewpoint, the path, the beach, the water]. Straight-down drone shots matter most, they pin the layout. Ask me before downloading them, save them in references/ with the source, author and licence of each in references/REFERENCES.md, and add the folder to .gitignore, because they're other people's work. Then build the checking tools before anything pretty: six to nine fixed camera shots stored as plain numbers (position, heading, pitch, lens), each tied to a photo, a script that renders any shot in headless Chrome, and an outline mode that draws the render's coastline and silhouettes as lines over the real photo. Check against the photos after every change.</pre></div>
+</div></article><article class="term panel" id="osm-terrain">
+<figure style="--img:url('shots/osm-terrain.jpg')"><img src="shots/osm-terrain.jpg" alt="Terrain from OpenStreetMap in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">04</span>
+<h2>Terrain from OpenStreetMap</h2>
+<span class="label">Also called <b>OSM terrain, terrain from map data, heightfield</b></span>
+<p class="what">A photo doesn't give you the exact shape, so the agent opens OpenStreetMap, a free map anyone can edit. The coastline is there, the edges of the cliffs, the path, and even the height of the summit. I expected it to sculpt the cliff, but it doesn't sculpt anything. It builds the shape from the map.</p>
+<span class="label">In the course · Part 1, The research and the shape</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Build the terrain of [PLACE] from OpenStreetMap, not by sculpting and not from a downloaded model. Get the data through the Overpass API for a box around it ([south -8.760, west 115.460, north -8.745, east 115.484]): the coastline, the cliff lines (natural=cliff), the paths and steps, and the peaks with their heights. Convert it to metres around the summit and check it against satellite imagery. Then turn it into a grid of heights with a few hand-tuned numbers: a plateau, a ridge along the spine, a drop below every cliff-top line and sand only where the beach is, with everything at sea level at the waterline. No elevation data needed. Use 2048 by 2048 squares over [1,600 m], about 0.78 m each. Show it in plain grey, and keep the OpenStreetMap credit (ODbL) in the project and on the page.</pre></div>
+</div></article><article class="term panel" id="scanned-textures">
+<figure style="--img:url('shots/scanned-textures.jpg')"><img src="shots/scanned-textures.jpg" alt="Scanned PBR textures in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">05</span>
+<h2>Scanned PBR textures</h2>
+<span class="label">Also called <b>Poly Haven textures, photo-scanned materials, CC0 textures</b></span>
+<p class="what">The first surfaces, the rock, the sand and the green, looked like an old video game. So I asked: I hope this is not the final texture? In the fourth stage, the agent swaps them for real scanned textures from Poly Haven, a free library. And that's version one.</p>
+<span class="label">In the course · Part 1, Version one, in four stages</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>The surfaces painted from noise look like an old video game. Replace them with real scanned CC0 textures from Poly Haven for [the limestone, the layered rock, the wet rock, the beach sand and the scrub ground]. Ask me before downloading, with the source and the size of each, and credit them in CREDITS.md. Project them from three directions so the cliff faces don't smear. Recolour each scan by one measured gain (the target's average colour divided by the scan's, in linear light), so its detail survives and its colour matches the reference photos.</pre></div>
+</div></article><article class="term panel" id="one-job">
+<figure style="--img:url('shots/one-job.jpg')"><img src="shots/one-job.jpg" alt="One job per version in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">06</span>
+<h2>One job per version</h2>
+<span class="label">Also called <b>One change per round, version briefs, fixed review shots</b></span>
+<p class="what">From there, every version gets one job, and I open a new chat session for each one. I don't want to change the light and reshape the wave in the same round. And every version renders the same camera shots, so any two can be compared side by side.</p>
+<span class="label">In the course · Part 1, One job per version</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>From now on, one element per version: [light, rock, water, sand, the path, the plants, the scroll], then polish. Write docs/versions/README.md with that plan and a short brief for each version: the goal, the photos to match, what's out of scope and what done means. I'll start each version in a fresh chat with one line: Read docs/versions/README.md and docs/versions/[v2-light.md], then start [v2]. When a version is done, tag it in git and render the same nine fixed shots into docs/gallery/[vN]/, so any two versions compare shot for shot. Keep a speed budget too: no version makes any shot more than 10% slower than the one before.</pre></div>
+</div></article><article class="term panel" id="sun-from-photo">
+<figure style="--img:url('shots/sun-from-photo.jpg')"><img src="shots/sun-from-photo.jpg" alt="Sun from the photo's date and time in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">07</span>
+<h2>Sun from the photo's date and time</h2>
+<span class="label">Also called <b>EXIF sun position, solar position, physical sky</b></span>
+<p class="what">Version two is the light. One of the reference photos still has the date and time it was taken, so the sun goes exactly where it was in the sky that day. And like the water, the sky is calculated live in your browser.</p>
+<span class="label">In the course · Part 1, The foundation, two to eight</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Before you guess the light, check the reference photos' source pages for EXIF. If one has its date, time and GPS (ours: [6 April 2025 at 11:57:37, on the clifftop]), work out the sun's position from them with NOAA's solar position equations (ours came out 73.7 degrees up, at a heading of 20.7) and put the sun exactly there. Then drive the sky, the haze and the light from that one sun with a physical atmosphere (Sebastien Hillaire's 2020 model), so the sky and the light on the cliffs always match. Compare the render with the photo region by region.</pre></div>
+</div></article><article class="term panel" id="waves">
+<figure style="--img:url('shots/waves.jpg')"><img src="shots/waves.jpg" alt="Waves of every size in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">08</span>
+<h2>Waves of every size</h2>
+<span class="label">Also called <b>FFT ocean, wave spectrum, water colour from depth</b></span>
+<p class="what">Version four is the water, and it's a big step up from a flat, bright blue. Now it has waves of every size, and the colour changes with the depth, turquoise over the sand, darker further out.</p>
+<span class="label">In the course · Part 1, The foundation, two to eight</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Rebuild the open sea as a wave spectrum turned into a surface every frame by an inverse FFT on the GPU (Tessendorf's method). Use four cascades with patches of about 757, 107, 15 and 2.2 m so the tiles never line up, made of a long swell ([13 s from the south-west, 1.2 m high]) and the local wind sea ([JONSWAP, 7 m/s]). Colour the water from its depth, not from a picked blue: absorption per metre close to pure sea water (red 0.30, green 0.06, blue 0.04), so it's turquoise over white sand and navy in deep water. Keep the surf in front of the beach only. Judge it in short clips, not only stills.</pre></div>
+</div></article><article class="term panel" id="swash">
+<figure style="--img:url('shots/swash.jpg')"><img src="shots/swash.jpg" alt="Swash in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">09</span>
+<h2>Swash</h2>
+<span class="label">Also called <b>Run-up and backwash, wave wash on the sand</b></span>
+<p class="what">Version five is the sand, with a thin sheet of water running up the beach and sliding back. That sheet is the swash, and each wave sends its own.</p>
+<span class="label">In the course · Part 1, The foundation, two to eight</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Replace the water that rises over the whole beach like a tide with a swash: each wave sends a thin sheet up the sand. Move its edge like a ball thrown up a slope, fast then slowing, a stop, then draining back down more slowly. Keep it thin at the edge and thicker behind, and give each wave its own reach, so the next uprush meets the last backwash. Leave the sand wet behind it: a mirror for a couple of seconds, then dark and damp, drying over a minute. Work it out once per frame into one [1024 by 1024] map over the beach, and have the sea, the sand and the foam all read that same map, so they can never disagree.</pre></div>
+</div></article><article class="term panel" id="plants">
+<figure style="--img:url('shots/plants.jpg')"><img src="shots/plants.jpg" alt="Plants grown in code in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">10</span>
+<h2>Plants grown in code</h2>
+<span class="label">Also called <b>Procedural plants, procedural vegetation, generated foliage</b></span>
+<p class="what">Version seven is the plants, and none of them are downloaded. Every plant grows in code when the page loads, and they all move with the wind.</p>
+<span class="label">In the course · Part 1, The foundation, two to eight</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Don't download any plant models. Grow the plants in code when the page loads, about a second of JavaScript, each from a seed number so the same seed always grows the same plant. Make [six] species that really grow there ([a low coastal shrub, grass tussocks, scrub hanging off the ledges, pandanus, coconut palms and a broadleaf tree]), each in two or three variants. Draw the near ones as real geometry and the far ones as impostors baked at load from the same plants (64 views each). Move all of them in one shared wind with drifting gusts ([16 by 38 m, at 5.5 m/s]): the whole plant sways, each branch on its own beat, the leaves flutter, and a gust flips leaves to their paler undersides so you can see it cross a slope from far away.</pre></div>
+</div></article><article class="term panel" id="scroll-descent">
+<figure style="--img:url('shots/scroll-descent.jpg')"><img src="shots/scroll-descent.jpg" alt="Scroll-driven descent in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">11</span>
+<h2>Scroll-driven descent</h2>
+<span class="label">Also called <b>Scroll-driven camera, camera path on scroll, look-ahead camera</b></span>
+<p class="what">Version eight is where it becomes something you scroll, from the sky all the way down to the beach. But in version eight, the camera goes down some of the zigzags backwards. So in version nine, the camera looks where it walks.</p>
+<span class="label">In the course · Part 1, The foundation, two to eight</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Turn the scroll into one number for the camera's place on the way down, from 0 over [the bay] to 5 at [the water's edge], through [six] stops, and drive everything from it: the camera, the words and [a small readout of latitude, longitude and height]. Use Lenis for the weighted scroll, driven by GSAP's ticker. The camera flies down onto [the viewpoint], pauses on the view, then walks [the path] at eye height and ends on [the sand]. Make it look where it walks: follow the path's heading, smoothed over about 2.5 m and read 1.5 m ahead so it turns into a bend before it gets there, and let it lean toward the scenery by up to 30 to 40 degrees. Slow the scroll down in the bends (count each stretch as metres walked plus the degrees turned divided by 1.8), and keep the roll at zero.</pre></div>
+</div></article><article class="term panel" id="polishing">
+<figure style="--img:url('shots/polishing.jpg')"><img src="shots/polishing.jpg" alt="The polishing phase in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">12</span>
+<h2>The polishing phase</h2>
+<span class="label">Also called <b>Polish pass, visitor pass, feedback rounds</b></span>
+<p class="what">After eight versions the foundation is there, and from version nine to the end, it's the polishing phase. It starts the same way every time. I scroll the whole page like a visitor, and I look for what still feels off. Then you just say it in plain words, what you like, what you don't like and what you want to change.</p>
+<span class="label">In the course · Part 1, The polishing phase</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>We're in the polishing phase now, so nothing new gets added. I scrolled the whole page like a visitor, and here's what still feels off, in plain words: [The camera only faces one way, so on half the zigzags it's like we're going down backwards. The stairs are too perfect and linear. Add the odd broken step, more rocks, beaten wood.] Take one note per round, find the cause yourself, and spend the detail where people slow down. For each note, show me the same shots before and after.</pre></div>
+</div></article><article class="term panel" id="process-in-project">
+<figure style="--img:url('shots/process-in-project.jpg')"><img src="shots/process-in-project.jpg" alt="Process in the project in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">13</span>
+<h2>Process in the project</h2>
+<span class="label">Also called <b>Project memory, agent handover, PROCESS.md</b></span>
+<p class="what">Up to version thirteen, everything is built in Claude Code, Anthropic's agent, with Opus 5.5. Then I hand the project over to Codex, OpenAI's agent, running GPT-6 Astra. And the handover is easy, because the process lives in the project, not in the chat.</p>
+<span class="label">In the course · Part 1, The handover to Codex</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Keep the process in the project, not in the chat, so any agent can pick it up. Keep a PROCESS.md: what changed in each version, what went wrong and how it was fixed, and what's still weak. Keep docs/versions/ with the plan and a short brief for each version, and docs/gallery/ with the same fixed shots for every version. Keep a CLAUDE.md with the working rules and the traps that already cost time. Update all of them before you stop, so a new session in [another agent] can start from one line: Read CLAUDE.md, PROCESS.md and docs/versions/README.md, then start [v14].</pre></div>
+</div></article><article class="term panel" id="breaking-wave">
+<figure style="--img:url('shots/breaking-wave.jpg')"><img src="shots/breaking-wave.jpg" alt="Breaking wave in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">14</span>
+<h2>Breaking wave</h2>
+<span class="label">Also called <b>Spilling wave, shore break, wave curl and lip</b></span>
+<p class="what">A breaking wave is made of separate pieces, the curl, the foam and the spray. Each one can look right on its own, and the whole thing still looks wrong. In version twenty-six, the curl was rising on its own, cut off from the wave under it. So now the curl grows out of the wave itself, and it finally looks like one wave.</p>
+<span class="label">In the course · Part 1, One clock</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>My sea is a grid of heights, so it can't fold over into a curl. Give the breaking wave its own mesh: a ribbon along [the beach's] waterline with a column every half metre, each column a cross-section of the wave from its back to a little in front, bent through the stages of the break (steepening, a thin lip spilling forward down an open face, the lip landing, the collapse). Put neighbouring columns at slightly different stages so the wave peels along the beach. Don't lower the sea's own crest under the lip: the swell stays the solid body, and the lip grows out of the real crest height, so the curl is never cut off from the wave under it. Start the foam at the spilling crest, spread it down the falling lip, and throw spray where it lands.</pre></div>
+</div></article><article class="term panel" id="one-clock">
+<figure style="--img:url('shots/one-clock.jpg')"><img src="shots/one-clock.jpg" alt="One clock in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">15</span>
+<h2>One clock</h2>
+<span class="label">Also called <b>Shared timing, one wave phase</b></span>
+<p class="what">In version eighteen, Codex finds why the wave felt wrong. The curl had its own timing, so in places it landed before its own white water. So now every piece follows one clock, and the curl lands at the exact moment the foam bursts.</p>
+<span class="label">In the course · Part 1, One clock</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>The curl, the foam and the spray of my breaking wave don't feel like one wave. Check their timing first: give every piece the same clock, one stage value per wave taken from the sea's own surf function, and remove any offset a piece has of its own (ours had one of up to 0.30, so at one end the curl landed about three quarters of a second before its white water). Then share the impact moment, so the lip lands, the foam bursts and the spray goes up together (ours at stage 0.76). Show me matched clips from the same camera, before and after.</pre></div>
+</div></article><article class="term panel" id="self-verify">
+<figure style="--img:url('shots/self-verify.jpg')"><img src="shots/self-verify.jpg" alt="Self-verify in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">16</span>
+<h2>Self-verify</h2>
+<span class="label">Also called <b>Self-check loop, verification loop, short feedback rounds</b></span>
+<p class="what">My rounds get short, a screenshot of what bothers me and plain words. Like for the footprints: make it feel like only five people walked here, not a hundred. And I end most of my messages the same way: make it ultra realistic, and self-verify until it's perfect.</p>
+<span class="label">In the course · Part 1, Round after round</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>[Screenshot attached.] [There are too many footprints in the same place. Make it feel like five people walked here, not a hundred.] Make it ultra realistic. Make sure to self-verify until it's perfect: render the same shots before and after, compare them with the reference photos, fix what you find and check again. Then show me the side by side and a short clip.</pre></div>
+</div></article><article class="term panel" id="time-of-day">
+<figure style="--img:url('shots/time-of-day.jpg')"><img src="shots/time-of-day.jpg" alt="Time of day in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">17</span>
+<h2>Time of day</h2>
+<span class="label">Also called <b>Lighting presets, day and night switch</b></span>
+<p class="what">Until version thirty-one there was only one light, noon, the time of the photo. Now there's morning, noon, evening and night, and it's the same sun, just moved to another hour. The low light also showed problems noon was hiding, so try a low evening light early.</p>
+<span class="label">In the course · Part 1, The time of day</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Add a time of day switch with four lights: morning, noon, evening and night. Keep the same sun and move it to another hour on the same date: noon stays the photo's time ([11:57:37]), morning at 8:00, evening at 17:00, and night as an authored moonlit view (a dim blue light, a moon disk and stars the clouds can hide). Change everything from that one choice: the atmosphere, the sun's direction, the sky light, the clouds, the shadows, the reflections and the exposure. Dissolve from the last frame over about 850 ms, keep the choice in the URL, and switch at once for reduced motion. Then look at every shot in the evening light, because it shows problems noon hides.</pre></div>
+</div></article></div><h3 class="part-title" id="page"><span class="label">Part 2 · The landing page</span></h3><div class="terms"><article class="term panel" id="three-directions">
+<figure style="--img:url('shots/three-directions.jpg')"><img src="shots/three-directions.jpg" alt="Three directions in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">18</span>
+<h2>Three directions</h2>
+<span class="label">Also called <b>Design options as demos, A/B/C options, design exploration</b></span>
+<p class="what">When I don't know where to go next, I ask for three directions. And I don't want to read them, I want to see them. So the agent builds all three into the real page and records them, and I pick the one I like the most.</p>
+<span class="label">In the course · Part 2, Three directions</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Give me three directions for [the words beside the second postcard]. Don't describe them in a list. Build all three into the real page behind a URL switch (ours: ?spread=ledger, ?spread=figures, ?spread=line), record each one scrolling on desktop and on a phone, and show me the clips side by side with a short name for each. Keep the current version as the default until I pick. If none of them works, I'll ask for three new ones.</pre></div>
+</div></article><article class="term panel" id="loader">
+<figure style="--img:url('shots/loader.jpg')"><img src="shots/loader.jpg" alt="Loader on the hero in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">19</span>
+<h2>Loader on the hero</h2>
+<span class="label">Also called <b>Preloader as an intro, real loading progress</b></span>
+<p class="what">In V1, the loader is a plain bar and a count on black. Now it sits on the hero's own sand, with the shadows already moving, so it flows straight into the hero. And that loader is real. The water only rises when the 3D scene finishes a step, like the terrain or the plants.</p>
+<span class="label">In the course · Part 2, The loader</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Replace my loading screen (a bar and a count on black) with a loader that sits on the hero's own background, with its ambient motion already running, so it flows straight into the hero. Tie it to real steps of the 3D scene, not a timer, each with a weight and a label (ours: terrain 0.42 'Raising the headland', textures 0.1 'Laying down rock and sand', plants 0.22 'Growing the plants', path 0.06 'Cutting the path', warm-up 0.2 'Filling the bay'). Move the fill to nine tenths of the step it's waiting for, slowly, and to the top only once everything is in. Before the hero shows, draw a frame at points all the way down the page, so every shader is compiled behind the loader.</pre></div>
+</div></article><article class="term panel" id="clip-path">
+<figure style="--img:url('shots/clip-path.jpg')"><img src="shots/clip-path.jpg" alt="Clip path in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">20</span>
+<h2>Clip path</h2>
+<span class="label">Also called <b>clip-path, CSS mask, stencil, liquid fill text</b></span>
+<p class="what">The trick is two copies of the word, one on top of the other. The top one, in the colours of the sea, is cut along a wavy line that rises with the loading. That cut is called a clip path. It's like a stencil, and it hides everything outside its shape.</p>
+<span class="label">In the course · Part 2, The loader</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Make the name [Kelingking] fill with water while the page loads. Put two copies of the word in the same place: behind, the plain word in a faint ink (ours: rgba(23, 37, 61, 0.13)), and on top, the same word filled with the sea's gradient (#3cc4c9, #1c95ad, #0e5d7f from top to bottom, with background-clip: text). Cut the top copy with a clip-path polygon whose top edge is a wave. Raise the cut with translateY to the loading level and move the word back down by the same amount, so the word stands still and only the water's edge moves. Slide the wave 4.5% each way over 2.6 s, alternating, with the word moved the opposite way.</pre></div>
+</div></article><article class="term panel" id="css-animations">
+<figure style="--img:url('shots/css-animations.jpg')"><img src="shots/css-animations.jpg" alt="CSS animations while loading in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">21</span>
+<h2>CSS animations while loading</h2>
+<span class="label">Also called <b>Compositor animations, main thread blocking, Web Animations API</b></span>
+<p class="what">But while a heavy 3D scene loads, the page's code is too busy to draw, so anything it animates freezes. So during loading, only animations the browser plays on its own can move, like CSS animations. And the code joins in once the scene is ready.</p>
+<span class="label">In the course · Part 2, The loader</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>While my 3D scene builds, JavaScript is busy and can't draw a frame for seconds at a time, so anything it animates freezes (our loader's water stood still for five seconds, then jumped to the top). Make it a rule: during loading, only the browser animates. Move [the loader's fill, the leaves' sway, the shadows' drift and the gust] with CSS transitions, CSS keyframes or the Web Animations API, on transform and opacity only, so they keep running while the script is blocked. Give the fill a long transition toward where the loading is going ([5.5 s, cubic-bezier(0.16, 0.62, 0.3, 1)]). Start the motion the script draws only once the scene is ready, from where the browser left it, so nothing jumps. Then measure a real page load and show me the longest gap between frames.</pre></div>
+</div></article><article class="term panel" id="rehearsal">
+<figure style="--img:url('shots/rehearsal.jpg')"><img src="shots/rehearsal.jpg" alt="Physics fall with a rehearsal in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">22</span>
+<h2>Physics fall with a rehearsal</h2>
+<span class="label">Also called <b>Pre-run physics, deterministic landing, drop animation</b></span>
+<p class="what">When the loading is done, the postcard falls onto the sand with real physics. But a simulation lands wherever it lands, so the page does a rehearsal. It runs the fall once, invisibly, and sees where the card ends up. Then it plays the real fall, shifted by that much the other way, so the same physics lands exactly in place.</p>
+<span class="label">In the course · Part 2, The card falls</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>When the page has loaded, let [the postcard] fall onto [the sand] with real physics, not a keyframed drop. Simulate a stiff sheet let go above it (ours from a height of 0.84 times the screen's shorter side), stepped 240 times a second: gravity against air drag so it reaches a steady speed, a tilt the air keeps righting so it swings through level like falling paper, a glide toward its low edge, then the low corner touches first and it slaps flat around it with one small bounce. To make it land exactly where the layout wants it, run the whole fall once invisibly first, read where it ended (ours drifted 67 px right, 22 px up and turned 16 degrees), and start the visible fall shifted by exactly that much the other way. No easing correction at the end. Start the headline as it lands.</pre></div>
+</div></article><article class="term panel" id="handwritten">
+<figure style="--img:url('shots/handwritten.jpg')"><img src="shots/handwritten.jpg" alt="Handwritten headline in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">23</span>
+<h2>Handwritten headline</h2>
+<span class="label">Also called <b>Font pairing, write-on text, letter-by-letter reveal</b></span>
+<p class="what">In V1, the headline is a serif. So I asked for font pairings, and I chose one that feels like handwriting, because it fits a postcard. Each letter gets its own clip path, like the loader, and they open from the left, one after the other, like a pen.</p>
+<span class="label">In the course · Part 2, The headline</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Show me font pairings for my headline set in the real hero, not as a specimen sheet: [twelve] handwriting fonts with the same words and the same layout, with a sans for everything small. Once I pick one (ours: Vujahday Script, a brush pen, with Jost), make the headline write itself. Split it into letters with GSAP's SplitText, give each letter its own clip-path starting closed (inset(-45% 110% -65% -25%)), and open it from the left (inset(-45% -35% -65% -25%)) over 0.3 s, each letter 0.052 s after the last and 0.1 s more at each new word. Keep the clip wider than the letter's box so the swashes aren't cut. Draw the stroke under [the key word] last, by opening its clip from the left over 0.6 s.</pre></div>
+</div></article><article class="term panel" id="light-sweep">
+<figure style="--img:url('shots/light-sweep.jpg')"><img src="shots/light-sweep.jpg" alt="Sea gradient and light sweep in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">24</span>
+<h2>Sea gradient and light sweep</h2>
+<span class="label">Also called <b>Gradient text, shine sweep, text sheen</b></span>
+<p class="what">The colours come from the loader too, the sea's gradient, with a lighter orange, so the hero feels more joyful. And every few seconds, a soft light crosses the words.</p>
+<span class="label">In the course · Part 2, The headline</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Colour my headline with the same gradient as the loader's word: each letter gets it as its own background, cut to its shape with background-clip: text (ours: #3cc4c9 8%, #1c95ad 58%, #0e5d7f 116%), and [the key word] gets a lighter orange graded the same way (#f6a968, #e5804c, #cb5d30). Pad each letter's box and pull it back with negative margins, so the swashes get colour too. Then add a soft band of light as a second background (a 240 px white gradient at 34% opacity) that crosses the line every 11 seconds. Delay each letter by its place in the line (about 1.9 ms per pixel), so the band reads as one light passing over the words.</pre></div>
+</div></article><article class="term panel" id="generated-image">
+<figure style="--img:url('shots/generated-image.jpg')"><img src="shots/generated-image.jpg" alt="Generated background image in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">25</span>
+<h2>Generated background image</h2>
+<span class="label">Also called <b>AI image generation, image plate, placeholder swap</b></span>
+<p class="what">In V1, the sand is rendered from the 3D scene, and to me it's too dark and not playful. So I generated an image, sand as a background, with palm leaves and a seashell. Claude Code doesn't have built-in image generation, so I use OpenAI's GPT Image inside Codex. Then back in Claude Code, I just say which placeholder to replace.</p>
+<span class="label">In the course · Part 2, The sand</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>In Codex, with my project open: Generate three variations of [a top-down photo of fine, pale beach sand as a website background, a green palm frond cropped into the top-left corner, a small pale shell near the lower-right edge, soft palm shadows at the edges and wide open sand in the middle for the text], warm light from the upper left, no text and no people, 3840 x 2400 (16:10). Save them into [images/sand/] with the prompt in a text file next to them. Then in Claude Code: Replace the image with [beach-sand-variation-03-4k].</pre></div>
+</div></article><article class="term panel" id="layers">
+<figure style="--img:url('shots/layers.jpg')"><img src="shots/layers.jpg" alt="Layers like a stage set in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">26</span>
+<h2>Layers like a stage set</h2>
+<span class="label">Also called <b>Layer split, compositing, parallax layers</b></span>
+<p class="what">The problem is that a photo is flat. The sand, the shadows and the leaf are baked into one picture, and you can't move one part of it. So we split it into layers, like a stage set, with a new image of only the sand at the back.</p>
+<span class="label">In the course · Part 2, The sand comes alive</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>My hero's background is one photo with the sand, the shadows and a leaf baked in, so nothing can move on its own. Split it into layers like a stage set: at the back a clean plate with only the sand (I'll generate it, with no shadows and no leaves), then the palm shadows drawn live by code, then the leaves as transparent PNGs, then [the postcard] on top. Keep every layer in the same transformed container as the card, so they scale and turn together. To pick the plate, put each candidate under the live layers in the real page with the real headline on top, instead of judging them alone.</pre></div>
+</div></article><article class="term panel" id="multiply">
+<figure style="--img:url('shots/multiply.jpg')"><img src="shots/multiply.jpg" alt="Multiply blend in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">27</span>
+<h2>Multiply blend</h2>
+<span class="label">Also called <b>mix-blend-mode: multiply, blend mode, live shadows</b></span>
+<p class="what">On top of the sand, the palm shadows are drawn live in code, in a mode called multiply. It can only darken what's under it, like a real shadow.</p>
+<span class="label">In the course · Part 2, The sand comes alive</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Draw palm shadows over my [sand] in code, on a canvas: each frond a midrib that curls with a leaflet on each side at every step, each leaflet fluttering to its own beat. Lay the canvas over the sand and the card with mix-blend-mode: multiply, so it can only darken what's under it. Measure the shadow colour instead of mixing it by eye: ours came to about 43% of the sunlit sand and nearly neutral, so the near shadows are rgb(178, 179, 169) and the far ones rgb(192, 193, 184). For soft edges, draw them small (a quarter and two fifths of full size) and stretch them up, rather than using a CSS blur.</pre></div>
+</div></article><article class="term panel" id="transparent-png">
+<figure style="--img:url('shots/transparent-png.jpg')"><img src="shots/transparent-png.jpg" alt="Transparent PNG in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">28</span>
+<h2>Transparent PNG</h2>
+<span class="label">Also called <b>Cut-out, alpha PNG, swaying leaf</b></span>
+<p class="what">Then a palm leaf I generated on its own, as a transparent PNG. So it can hang in the corners of the hero and sway in the wind.</p>
+<span class="label">In the course · Part 2, The sand comes alive</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Generate one palm leaf on its own for my hero's corners: [the tip of a fresh green palm frond, seen from above, soft light from the upper left], on a plain background with nothing else in the frame. Image tools usually give it back on white, so take the white out properly: edge pixels are part leaf and part white, so work out how much of each and remove the white from the colour too, or you get a pale halo. Check it on a dark background. Then hang it by its stem just off screen in [the top corners], the second one mirrored, with a size and an angle that keep it clear of the logo and the menu. Sway it with a looping animation built from a few sine waves that each fit a whole number of times into [20 s], so the loop has no seam.</pre></div>
+</div></article><article class="term panel" id="sand-gust">
+<figure style="--img:url('shots/sand-gust.jpg')"><img src="shots/sand-gust.jpg" alt="Sand gust in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">29</span>
+<h2>Sand gust</h2>
+<span class="label">Also called <b>Ambient motion, idle animation, wind gust</b></span>
+<p class="what">And from time to time, a gust blows sand across the postcard. Now the hero feels alive, even when nobody scrolls.</p>
+<span class="label">In the course · Part 2, The sand comes alive</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>My hero feels like a still image when nobody scrolls. Add a gust now and then: sand skimming across the ground and over [the card] in streamers that snake downwind. Read the grains' colours off the sand photo, most a little lighter (sand in the air catches the sun) and some darker, so they show over pale sand and over the card. Draw the streamers once onto a long sheet that lies along the wind, two copies end to end, and play a gust as that sheet sliding downwind across the screen over [3.3 s] while it fades in and out, so the browser can run it on its own. Pull the leaves with it and lift the card's windward edge a little. Every [8.5 to 12.5 s], and once as the scroll begins.</pre></div>
+</div></article><article class="term panel" id="live-postcard">
+<figure style="--img:url('shots/live-postcard.jpg')"><img src="shots/live-postcard.jpg" alt="Live 3D postcard in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">30</span>
+<h2>Live 3D postcard</h2>
+<span class="label">Also called <b>Paused render as an image, live canvas as a picture</b></span>
+<p class="what">It looks like a photo, but there's no photo and no screenshot. It's the live 3D scene from Part 1, running right there in the page. To look like a print, it's paused: the camera stops, the sea stops, and a glossy sheen sits on top. And the camera starts moving on your first scroll, so you see depth inside what you took for a photo.</p>
+<span class="label">In the course · Part 2, The postcard</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Make the picture on my postcard the live 3D scene itself, not a screenshot and not a copy made for the card. Keep the canvas the size of the screen, and put it in a container that's scaled down, turned and moved so the canvas lands where the card's picture is, then clip it to the card's shape. Add the paper, the shadow and a glossy sheen as plain elements in the same container. To make it read as a print, stop the camera and the sea's clock while the card is at rest, and let the card lean a little toward the mouse with the sheen moving across it. Don't desaturate the picture. Start the camera moving on the first scroll, while the card is still small.</pre></div>
+</div></article><article class="term panel" id="transform">
+<figure style="--img:url('shots/transform.jpg')"><img src="shots/transform.jpg" alt="Transform in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">31</span>
+<h2>Transform</h2>
+<span class="label">Also called <b>CSS transform, scale and rotate, zoom into an image</b></span>
+<p class="what">The scene is always the size of the screen. But at the top, it's scaled down to about forty percent, turned a little, and moved onto the sand. That's called a transform. When you scroll, the transform goes back to nothing, so nothing fades, nothing is swapped and there's no seam.</p>
+<span class="label">In the course · Part 2, The postcard</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Bring my postcard up to full screen with one transform going back to nothing. At rest, the card's container is moved, rotated and scaled so the full-screen canvas lands on the card (ours: about 40% of the screen's width, turned -6 degrees, its middle at 70.5% across and halfway down). As the scroll takes a value e from 0 to 1, scale exponentially for a steady zoom (scale = exp((1 - e) times ln(s))), let the place and the turn settle early (multiply them by (1 - e) to the power 1.6), and open the clip-path inset from the card's size to the whole frame over the last part of the way, from e = 0.45. At e = 1, set the transform and the clip-path to none, so the page is just the full-screen canvas again. Nothing cross-fades.</pre></div>
+</div></article><article class="term panel" id="dive-reverse">
+<figure style="--img:url('shots/dive-reverse.jpg')"><img src="shots/dive-reverse.jpg" alt="The dive in reverse in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">32</span>
+<h2>The dive in reverse</h2>
+<span class="label">Also called <b>Reusable transition, resting poses, one progress value</b></span>
+<p class="what">At two places on the way down, the scene shrinks back into a postcard on the sand, with the text beside it, and then you dive back in. In the code, the card has four places to rest, and one number that goes from lying on the sand to filling the screen. So the transition is built once, and used four times. And the sand under it only changes while the picture fills the screen, so you never see it swap.</p>
+<span class="label">In the course · Part 2, In reverse</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Reuse my hero's dive in reverse further down the page. Give the card a list of places to rest (ours: hero, walk with the card on the right, beach with the card on the left, end), each with its own place, size and turn, and drive all of them with one number, up, from 0 (lying on the sand) to 1 (the picture is the whole screen). The scroll says which pose and how far up. Change the pose only while up is 1 and the picture covers everything, and lay the right sand for the new pose at that moment, so nobody sees it swap. Bring the words in beside the card as it lands (up below 0.1) and take them away as soon as it lifts (above 0.03).</pre></div>
+</div></article><article class="term panel" id="the-line">
+<figure style="--img:url('shots/the-line.jpg')"><img src="shots/the-line.jpg" alt="The Line in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">33</span>
+<h2>The Line</h2>
+<span class="label">Also called <b>Route line, progress path, you are here marker</b></span>
+<p class="what">For the text beside the postcards, I asked for three layouts, and picked The Line. It draws the walk, with a dot where you are.</p>
+<span class="label">In the course · Part 2, A surface for each postcard</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Beside [the second postcard], draw [the walk] as a line: an SVG path of [the steps from the railing at 150 m down to the sand at 0 m] with pathLength="1", stroke-dasharray: 1 and stroke-dashoffset: calc(1 - var(--d)), so one CSS variable --d from 0 to 1 draws it. Put a dot on the same path with offset-path, and move it with offset-distance to where the postcard is ([you are here, the ridge, 93 m]), with a time at each end ([06:10] and [07:00]). Draw it as the card lands, with the headline.</pre></div>
+</div></article><article class="term panel" id="card-flip">
+<figure style="--img:url('shots/card-flip.jpg')"><img src="shots/card-flip.jpg" alt="Card flip in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">34</span>
+<h2>Card flip</h2>
+<span class="label">Also called <b>3D card flip, two-sided card, flip to a form</b></span>
+<p class="what">At the end, the last postcard lies on the footprints in the sand. And when it turns over, the back of the card is the booking form.</p>
+<span class="label">In the course · Part 2, The wave</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>At the end of my page, turn [the last postcard] over into [a booking form] as the scroll goes on. Use two elements, the front and the back, given the same motion half a turn apart (rotateY from 0 to 180 degrees with the scroll), and hand over from one to the other when the card is edge-on. Make it look held, not hinged: pick it up as it turns (up to 16% of its width toward the eye at edge-on), tip it about 5 degrees and twist it 2.2 degrees in its own plane on the way, and darken each face by up to 36% as it turns away from the light. Keep its shadow on the sand, narrowing and softening as the card lifts. Put real form fields on the back.</pre></div>
+</div></article><article class="term panel" id="borrowed-water">
+<figure style="--img:url('shots/borrowed-water.jpg')"><img src="shots/borrowed-water.jpg" alt="Borrowed water in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">35</span>
+<h2>Borrowed water</h2>
+<span class="label">Also called <b>Colour ratio transfer, image-based water, foam by whiteness</b></span>
+<p class="what">That last picture has no sea, so the wave borrows its water from another photo. For every point, the page measures how much darker, bluer and brighter that photo's water is than its dry sand, and puts that difference on the footprints. So the water looks real, and you still see the footprints under it. And the foam is the only part of the photo that's white in every colour, so it's easy to lift off, and it rides the front of each wave.</p>
+<span class="label">In the course · Part 2, The wave</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>My last card lies on a picture of sand with no sea in it. Make a wave come in over it by borrowing the water from another picture of the same kind of sand with the sea's edge in one corner ([sand-end-sea.jpg]). In a fragment shader, divide that picture's water by its own dry sand colour (ours: 0.892, 0.778, 0.633) and multiply the sand under the card by that ratio, point for point, so the footprints still show under the water. Take the foam as the pixels that are white in all three channels (the smallest of r, g and b) and lay it along each wave's front. Bake a map of how far each point of that picture is from its water's edge, and look up the point that's as far behind its edge as this point is behind the wave's front. A wave every [7.8 s], each a different size, up fast and back about twice as slowly.</pre></div>
+</div></article><article class="term panel" id="score">
+<figure style="--img:url('shots/score.jpg')"><img src="shots/score.jpg" alt="Score out of ten in the Kelingking Beach build" loading="lazy"></figure>
+<div class="body">
+<span class="num">36</span>
+<h2>Score out of ten</h2>
+<span class="label">Also called <b>Score to target, rubric feedback</b></span>
+<p class="what">When I saw the wave, I gave it a five, and asked for at least an eight. A score is useful feedback. It says how far off it is, so the agent has to find what's wrong. Here, it found the wet sand was too light, the foam was too stiff, the edge was too straight and the water had no shine.</p>
+<span class="label">In the course · Part 2, The wave</span>
+<div class="prompt"><div class="label"><span>Copy-paste prompt</span><button class="copy" type="button">Copy prompt</button></div><pre>Right now I feel [the wave] is a five. Try to reach at least an eight. Don't ask me what's wrong: put the render next to [the picture it borrows from] and write the list of what keeps it from an eight yourself, then fix them one at a time and show me before and after clips. (Ours: the water was paler than the dry sand, the foam was one stiff ribbon, the edge was a clean line, and nothing glittered.)</pre></div>
+</div></article></div></section>
+<div id="prompts"><section class="block" id="prompt-01"><span class="label">01 · Start a page like this</span><h2>Starter prompt for the landing page</h2>
+<p>It lays out the whole page, section by section, in the order you scroll. Give it your own 3D scene and your own place, then add the effects one at a time from the vocabulary above.</p>
+<div class="prompt"><div class="label"><span>Template</span><button class="copy" type="button">Copy prompt</button></div><pre>Build a premium travel landing page around my 3D scene of [PLACE] (three.js, already built in this project). Keep the scene exactly as it is and build the page around it.
+
+Concept: a travel postcard lying on the sand, with a real view of the scene on it. When the visitor scrolls, they go into the postcard and end up inside the 3D scene.
+
+Sections, in order:
+1. Loader: the name of the place fills with water while the scene loads, using the same clip path trick as the postcard. The count never runs ahead of the download.
+2. Hero: the postcard falls onto the sand with real physics, rehearsed once invisibly so it lands exactly in place. As it lands, the headline writes itself letter by letter in a handwritten font, in the loader's colours.
+3. Into the postcard: the picture on the card is the live scene itself, not a screenshot. Keep the scene full screen, scale it down to about 40 percent, turn it a little and place it on the sand (a transform), cut it to the card's shape with a clip path, and pause it so it looks like a print. On scroll, the transform goes back to nothing until it fills the screen. Nothing fades and nothing is swapped.
+4. The descent: the scroll walks the camera down the path to the beach, with short cards on the way.
+5. Twice on the way down, the same transition in reverse: the scene shrinks back into a postcard on the sand, and the next scroll goes back into it. Drive every postcard with one number, so the transition is built once and used [four] times, and everything plays backwards when you scroll up.
+6. The beach: a small bar to change the time of day ([Morning, Noon, Evening, Night]).
+7. The end: the last postcard lies on footprints in the sand and turns over into the booking form.
+
+Style: [the place's own look, for example warm sand, an orange accent and a handwritten headline font], never a generic template. Each postcard sits on its own surface: plain sand at the back, shadows drawn in code in multiply mode, and a cut-out leaf as a transparent PNG that sways in the wind.
+
+Build: plain HTML and JavaScript, three.js, GSAP and Lenis, no build step. Make the hero first and spend most of the time there. Save every version so I can go back.</pre></div></section><section class="block" id="prompt-02"><span class="label">02 · A real place in 3D, from map data</span><h2>The published starter prompt for the 3D scene</h2>
+<p>The prompt from the scene's repo, word for word. Paste it into Claude Code or Codex in an empty folder. It builds the foundation of the island in five steps and stops after each one to show you. To build another place, read the instructions next to it in the repo.</p>
+<div class="prompt"><div class="label"><span>Real prompt, word for word</span><button class="copy" type="button">Copy prompt</button></div><pre>I want to rebuild a real place in the browser: Kelingking Beach on Nusa Penida, Bali, the
+headland everyone calls the T-Rex. The end result is a scroll-driven landing page in three.js.
+You start high above the bay, the scroll flies you down onto the clifftop viewpoint, walks you
+down the path on the ridge, and you end standing on the sand at the water's edge with waves
+breaking in front of you.
+
+This prompt is the foundation only: make the place recognisable and get the whole descent
+working end to end. We polish one element at a time afterwards, so set the project up for
+that too. Work in the steps below, and stop at the end of each one to show me.
+
+WHAT MATTERS MOST
+- The shape has to read as Kelingking from the famous clifftop view. If the T-Rex doesn't
+  read, nothing else matters.
+- Water, sand and rock should end up looking real at every distance, from a kilometre up to
+  standing on the beach. For now: believable and physically sensible, not perfect.
+- Plants can be invented, but they should feel alive, not like a painted green surface.
+- Don't sculpt anything by hand and don't download a 3D model of the place. Build it from
+  map data and code.
+
+STACK
+- Plain HTML and JavaScript, three.js from a CDN, no build step, served by a small local
+  server. Lenis for the smooth scroll, GSAP for the text.
+
+THE PLACE (check all of this yourself, don't trust me)
+- The summit of the head, "Puncak Kelingking", is around -8.7532, 115.4720, about 111 m high.
+  It's tagged in OpenStreetMap.
+- The ridge runs from the clifftop viewpoint in the north-east towards the south-west, then
+  hooks west into the head. The beach sits inside the hook. There's a small rock islet just
+  off the head.
+- The viewpoint platform is roughly 150 m above the sea. From there, about 150 concrete steps,
+  then a steep dirt path with bamboo handrails tied with blue rope, zigzagging down to the sand.
+- White coral sand, turquoise water over the sand, deep navy further out, a strong shore break.
+- Leave out the unfinished glass lift on the cliff.
+
+STEP 0. REFERENCES AND DATA, BEFORE BUILDING ANYTHING
+- Find 20 to 30 reference photos, sorted by the stops of the scroll: from the air, the clifftop
+  viewpoint, the path, the beach, the water. Drone shots looking straight down matter most,
+  they pin the layout. Wikimedia Commons and Unsplash are good sources. Ask me before
+  downloading them, then save them in references/, list the source, author and licence of each
+  in references/REFERENCES.md, and add the photos to .gitignore. They're other people's work and
+  never get committed.
+- Get the OpenStreetMap data for the area through the Overpass API (roughly south -8.760,
+  west 115.460, north -8.745, east 115.484): the coastline, the cliff lines (natural=cliff),
+  the paths and steps, the peaks with their heights, the viewpoints. Convert it to metres
+  around the summit. Check it against satellite imagery before you use it. OpenStreetMap data
+  is ODbL, so keep the attribution in the project and on the page.
+- If a photo still has its EXIF (date, time, GPS), use it. It tells you where the sun was.
+- Show me the photos on a simple reference page, grouped by stop.
+
+STEP 1. THE SHAPE, IN GREY
+- Build the terrain from the map lines plus a few hand-tuned numbers: a plateau, a ridge along
+  the spine, a drop below every cliff-top line (sheer on the head, steep where the path comes
+  down), and sand only where the beach is. Everything comes down to sea level at the waterline.
+  No elevation data needed.
+- A grid of heights can't draw a vertical cliff well. Once the shape is right, plan to give the
+  cliff faces their own geometry.
+- Show it in plain grey first, no materials.
+- Build the checking tools now, before anything pretty:
+  - Six to nine fixed camera shots along the descent, stored as plain numbers (position,
+    heading, pitch, lens), each tied to a reference photo. Include the clifftop viewpoint and
+    the overview from the air.
+  - A script that renders any shot in headless Chrome and saves the image.
+  - An outline mode that draws the render's coastline and silhouettes as lines over the real
+    photo, so every mismatch shows.
+- Tune the shape until the outline matches on the viewpoint and the overview. Show me.
+
+STEP 2. THE SEA
+- Colour from depth over white sand: turquoise in the shallows, navy in deep water (water
+  absorbs red light first).
+- Waves at several sizes, from the swell down to ripples, so it holds up from the air and from
+  the beach.
+- Surf only in front of the beach, breaking where the water gets shallow, with foam. Elsewhere
+  the swell runs straight into the rock.
+- Judge the water in short clips, not only stills.
+
+STEP 3. SURFACES AND PLANTS
+- Real scanned CC0 textures from Poly Haven for the limestone, the sand, the ground and the
+  path. Ask me before downloading anything, with the source and the size. Project them from
+  three directions so the cliff faces don't smear. Credit them in a CREDITS.md.
+- Horizontal layers in the limestone faces.
+- Plants grown in code from a seed number, a few species (low coastal shrubs, grass, palms),
+  all moving in one shared wind. No plant downloads.
+- Compare with the photos again, region by region: sky, sea, sand, rock.
+
+STEP 4. THE DESCENT
+- Turn the scroll into one number for the camera's place on the way down, 0 over the bay to 5
+  at the water's edge, and drive everything from it: the camera, the text, and a small readout
+  of latitude, longitude and height.
+- The camera flies down onto the clifftop platform, pauses on the view, then walks the path at
+  eye height, looking where it walks, and ends on the sand. Slow the scroll down in the bends.
+- One short line of copy at each stop, an elegant serif headline. A loader that shows the real
+  loading progress.
+
+HOW WE WORK AFTER THIS
+- Put the project in git. Tag each step (stage-1, stage-2 ...) and the end of this prompt as v1.
+- Render the fixed shots into docs/gallery/v1/, so every later version can be compared shot
+  for shot.
+- Write docs/versions/README.md with the plan for the next versions, one element each: light,
+  rock, water, sand, path, plants, the scroll, then polish. Give each a short brief: the goal,
+  the photos to match, what's out of scope, and what done means.
+- Keep a PROCESS.md: what changed, what went wrong and how it was fixed, what's still weak.
+- A speed budget: no version makes any shot more than 10% slower than the one before.
+
+At every step, check your own work against the photos before telling me it's done, and show
+me side by sides and short clips. Self-verify until it's right.</pre></div><p class="after"><a href="https://github.com/Sam1983Aing/turun-source/blob/main/teach/03-starter-prompt.md">The prompt and how to point it at your own place →</a></p></section><section class="block" id="prompt-03"><span class="label">03 · How the scene started</span><h2>My first message for the 3D scene</h2>
+<p>My first message to the agent, dictated, word for word. No perfect prompt, just the vision: the island from far away, then down the path to the sand.</p>
+<div class="prompt"><div class="label"><span>Real prompt, word for word</span><button class="copy" type="button">Copy prompt</button></div><pre>So what I would like is maybe have like an overview of the island. So the, surrounding like the T-Rex shape, uh, the beach, seen from afar, and then try to from the scrolling we can like go downstairs the the the path uh, and then just going down straight at the beach point of view. So we are at the very very bottom seeing like the sand and the wave um, I know this is something big so let's try to find it so yeah we can do in step um now you can just browse try to find the best images for references um for all point of view so we can reproduce the best it can Let's build this in three JS.</pre></div></section><section class="block" id="prompt-04"><span class="label">04 · How the landing page started</span><h2>The postcard idea, as I sent it</h2>
+<p>The first message of the landing page, dictated, word for word. It asks for a brainstorm first, and it keeps one idea no matter what: the postcard that becomes the scene.</p>
+<div class="prompt"><div class="label"><span>Real prompt, word for word</span><button class="copy" type="button">Copy prompt</button></div><pre>Okay, so we built a nice 3D sense um, it has some text but it doesn't feel like um, a landing page if it does it's a the, the text layout UI is very average it's like a, a two out of ten but the 3D scene is really premium that I want to keep Now, my goal is to create a very premium landing page. Uh, maybe like uh, presenting an exotic location to visit, to take a trip to. So um, yeah, you should brainstorm how we can turn it into a like kind of realistic landing page. Um, Maybe like the uh, the selling point is uh, like a hard hike rewarded by calmness at the beach stuff like that. On the beach, maybe we can add some more element. Uh, I don't know yet what kind. Maybe we can have one like one one boat waiting down and some uh, some stuff. I don't know. Uh, um, Yes, you have. We, sh we should brainstorm. Um, and uh, yeah, I don't know yet, but just uh, before you do anything, just um, let's brainstorm together and give me idea and direction how we can go about it. Uh, for the hero section, uh, I had this idea. Um, So I don't know how to call the, the technique, but for, for me, when I see it, it's like flat two D into three D. So it's it feels like we're looking at an image, but then as we start scrolling, the image becomes three D. So what I would like to to try to achieve uh, maybe have like a nice overview shot of our actual three D scene, inside a postcard, a nice postcard, and on the on the left on on the left side maybe like welcome to the T-Rex and, and iconic T-Rex stuff like that and then as we start scrolling camera starts zooming in towards a postal card and then uh the postal card will be like from a flat view and then we start seeing the actual depth going to the the scene so we, we should use what we build and not recreate something for the map the postal card so um yeah just should find a way to make it really seamless transition um so that's my idea so far um let let right now is a brainstorming session provide idea but the postcard i want to keep it no matter what and then just provide option on how we can turn it into a nice landing page.</pre></div></section><section class="block" id="prompt-05"><span class="label">05 · The review note</span><h2>One element per version</h2>
+<p>The loop behind all 34 versions. A fresh chat per element, a screenshot and what feels off in plain words, and the same ending every time.</p>
+<div class="prompt"><div class="label"><span>Template</span><button class="copy" type="button">Copy prompt</button></div><pre>Here's a screenshot of [THE SPOT, for example the wave breaking on the beach]. [What feels off, in one sentence, for example: when the wave breaks it feels disconnected, like it's not the same wave anymore.]
+
+Change only this element and keep everything else exactly as it is. Save it as the next version and render the same camera shots, so I can compare before and after side by side.
+
+Make it ultra realistic, and self-verify until it's perfect.</pre></div></section><section class="block" id="prompt-06"><span class="label">06 · Three directions</span><h2>When you don't know where to go next</h2>
+<p>How the walk down the cliff and the sand got their look. Ask for three directions built into the real page and recorded, so you watch them instead of reading about them. Then you decide.</p>
+<div class="prompt"><div class="label"><span>Template</span><button class="copy" type="button">Copy prompt</button></div><pre>I'm not happy with [THE SECTION, for example the walk down the cliff] yet, and I don't know what I want. Give me three different directions for it.
+
+Build all three into the real page behind a switch in the URL ([?option=a], [?option=b], [?option=c]), keep everything else the same, and record a short video of each one scrolling through that section on desktop. Tell me in one line what each direction is, and which one you'd pick and why. I'll make the call after watching them.</pre></div></section></div>
+<footer><p>Made by Sam Aing for the course Build Interactive 3D Landing Pages with Claude Code and Codex. The page's code, three.js and Lenis are MIT, GSAP uses its free standard licence, the textures are CC0 scans from Poly Haven, the map data is © OpenStreetMap contributors (ODbL), and the fonts are SIL Open Font License.</p><p><a href="https://x.com/SammmAing">X</a> · <a href="https://www.linkedin.com/in/samnang-aing-639168341/">LinkedIn</a> · <a href="https://www.threads.com/@prompting_lab/">Threads</a> · <a href="https://www.instagram.com/samnang.aing/">Instagram</a></p></footer>
+</div>
+<div class="lightbox"><img alt=""></div>
+<script src="sheet.js"></script>
+</body></html>
